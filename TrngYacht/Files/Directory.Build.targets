@@ -1,0 +1,19 @@
+<Project>
+	<ItemGroup Condition="'$(PkgPath)' != ''">
+		<Compile Remove="$(PkgPath)/TrngYacht/Assemblies/**" />
+		<Compile Remove="$(PkgPath)/TrngYacht/Data/**" />
+		<Compile Remove="$(PkgPath)/TrngYacht/SqlScripts/**" />
+		<Compile Remove="$(PkgPath)/TrngYacht/Schemas\**" />
+		<Compile Remove="$(PkgPath)/TrngYacht/Resources/**" />
+		<EmbeddedResource Remove="$(PkgPath)/TrngYacht/Assemblies/**" />
+		<EmbeddedResource Remove="$(PkgPath)/TrngYacht/Data/**" />
+		<EmbeddedResource Remove="$(PkgPath)/TrngYacht/SqlScripts/**" />
+		<EmbeddedResource Remove="$(PkgPath)/TrngYacht/Schemas/**" />
+		<EmbeddedResource Remove="$(PkgPath)/TrngYacht/Resources/**" />
+		<None Remove="$(PkgPath)/TrngYacht/Assemblies/**" />
+		<None Remove="$(PkgPath)/TrngYacht/Data/**" />
+		<None Remove="$(PkgPath)/TrngYacht/SqlScripts/**" />
+		<None Remove="$(PkgPath)/TrngYacht/Schemas/**" />
+		<None Remove="$(PkgPath)/TrngYacht/Resources/**" />
+  </ItemGroup>
+</Project>
